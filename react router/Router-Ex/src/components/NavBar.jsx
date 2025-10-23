@@ -1,11 +1,10 @@
 import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
-import NavDropdown from "react-bootstrap/NavDropdown";
+import Todo from "./Todo";
+import { Link } from "react-router-dom";
 import About from "./About";
 import Home from "./Home";
-import Contact from "./Contact";
-
 function NavBar() {
   return (
     <Navbar expand="lg" className="bg-body-tertiary">
@@ -13,14 +12,17 @@ function NavBar() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto">
-            <Nav.Link as={About} to="/">
+            <Nav.Link as={Link} to="/">
               About
             </Nav.Link>
-            <Nav.Link as={Home} to="/home">
+            <Nav.Link as={Link} to="/home/some">
               Home
             </Nav.Link>
-            <Nav.Link as={Contact} to="/contacts">
+            <Nav.Link as={Link} to="/contact">
               Contact
+            </Nav.Link>
+            <Nav.Link as={Link} to="/todoapp">
+              Todo
             </Nav.Link>
             {/* <NavDropdown title="Dropdown" id="basic-nav-dropdown">
               <NavDropdown.Item href="#action/3.1">Action</NavDropdown.Item>

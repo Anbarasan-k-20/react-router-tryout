@@ -5,7 +5,7 @@ const Home = () => {
   let { id } = useParams();
 
   return (
-    <div>
+    <div className="container">
       <h1>Home Page {id}</h1>
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, quo

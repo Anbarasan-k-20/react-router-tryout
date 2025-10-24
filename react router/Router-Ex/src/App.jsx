@@ -5,29 +5,13 @@ import Contact from "./components/Contact";
 import Profile from "./components/Profile";
 import NavBar from "./components/NavBar";
 import Todo from "./components/Todo";
+import Products from "./components/Products";
 const App = () => {
   // let id = "StarBoy";
   return (
     <>
       <div className=".container">
         <BrowserRouter>
-          {/* <ul>
-          <li>
-            <Link to="/">About</Link>
-          </li>
-          <li>
-            <Link to={`/home/${id}`}>Home</Link>
-          </li>
-          <li>
-            <Link to="/contact">Contact</Link>
-          </li>
-          <li>
-            <Link to="/todoapp">Todo-App</Link>
-          </li>
-          <li>
-            <Link to="/profile">Profile</Link>
-          </li>
-        </ul> */}
           <NavBar />
           <Routes>
             <Route path="/" element={<About />}>
@@ -36,6 +20,7 @@ const App = () => {
             <Route path="/home/:id" element={<Home />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/todoapp" element={<Todo />} />
+            <Route path="/products" element={<Products />} />
           </Routes>
         </BrowserRouter>
       </div>

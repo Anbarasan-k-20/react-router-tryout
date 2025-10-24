@@ -2,12 +2,14 @@ import { useState } from "react";
 
 const Todo = () => {
   let [liValue, setLiValue] = useState("");
+  let [taskList, setTaskList] = useState([]);
   // console.log(value);
 
   let showList = () => {
     if (liValue == "") return;
     console.log(liValue);
-    // setValue("");
+    setTaskList([...taskList, liValue]);
+    setLiValue("");
   };
 
   return (
@@ -25,10 +27,10 @@ const Todo = () => {
           Add To Task
         </button>
         <ul>
-          {/* <li>hello</li>
-        {liValue.map((val) => (
-          <li>{val}</li>
-        ))} */}
+          <li>hello</li>
+          {taskList.map((li, ind) => (
+            <li key={ind}>{li}</li>
+          ))}
         </ul>
       </div>
     </>
